@@ -14,7 +14,6 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 title: Your o7ye
-description: "o7ye blog"
 url: "https://o7ye.github.io"
 baseurl: "/blog"
 
