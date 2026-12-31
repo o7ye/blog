@@ -9,10 +9,4 @@ test first
 
 <br />
 
-[77]\(<https://a.com>)
-
-[GitHub]\(<https://github.com>
-
-<br />
-
-<br />
+[yy](example.com)
