@@ -4,3 +4,10 @@
 
 layout: home
 ---
+---
+
+## layout: home
+
+## title: o7ye blog
+
+---
