@@ -20,7 +20,7 @@ baseurl: "/blog"
 
 # Build settings
 markdown: kramdown
-theme: jekyll-theme-modernist
+theme: minima
 plugins:
   - jekyll-feed
 
