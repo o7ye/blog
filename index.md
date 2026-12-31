@@ -4,10 +4,6 @@
 
 layout: home
 ---
----
+layout: home
 
-## layout: home
-
-## title: o7ye blog
-
----
+title: o7ye blog
